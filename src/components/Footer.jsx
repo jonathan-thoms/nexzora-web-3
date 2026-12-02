@@ -1,7 +1,5 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import CookieModal from './CookieModal';
 
 const FOOTER_LINKS = {
   Offerings: [
@@ -29,8 +27,6 @@ const FOOTER_LINKS = {
 };
 
 export default function Footer() {
-  const [cookieModalOpen, setCookieModalOpen] = useState(false);
-
   return (
     <footer className="bg-navy-50 text-navy-950 border-t border-navy-200/80" id="footer">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-10">
@@ -178,19 +174,9 @@ export default function Footer() {
             >
               Terms of Service
             </Link>
-            <button
-              type="button"
-              onClick={() => setCookieModalOpen(true)}
-              className="text-[12px] sm:text-[12.5px] text-navy-600 hover:text-zenith font-medium transition-colors duration-150 py-1 cursor-pointer bg-transparent border-none"
-            >
-              Cookie Settings
-            </button>
           </div>
         </div>
       </div>
-
-      {/* Interactive Cookie Settings Modal */}
-      <CookieModal isOpen={cookieModalOpen} onClose={() => setCookieModalOpen(false)} />
     </footer>
   );
 }
