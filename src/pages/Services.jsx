@@ -276,9 +276,6 @@ export default function Services() {
                     <span className="font-display text-[14px] font-bold text-zenith">
                       0{i + 1}
                     </span>
-                    <span className="text-[10.5px] font-mono font-medium px-2.5 py-0.5 rounded-full bg-navy-50 text-navy-700 border border-navy-100/80 truncate">
-                      {service.badge}
-                    </span>
                   </div>
 
                   <h3 className="font-display text-[17.5px] font-bold text-navy-950 mb-2.5 group-hover:text-zenith transition-colors duration-200 leading-snug">

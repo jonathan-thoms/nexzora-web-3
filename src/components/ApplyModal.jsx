@@ -134,13 +134,16 @@ export default function ApplyModal({ isOpen, onClose, job }) {
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <div className="inline-flex items-center gap-2 mb-1.5">
-                    <span className="text-[11px] font-semibold text-zenith uppercase tracking-wider bg-zenith/10 px-2.5 py-0.5 rounded-full">
+                    <span className="text-[11px] font-semibold text-zenith uppercase tracking-wider">
                       {job?.department || 'Careers'}
                     </span>
                     {job?.location && (
-                      <span className="text-[12px] text-navy-400">
-                        {job.location}
-                      </span>
+                      <>
+                        <span className="text-navy-600">·</span>
+                        <span className="text-[12px] text-navy-400">
+                          {job.location}
+                        </span>
+                      </>
                     )}
                   </div>
                   <h3 className="text-[18px] sm:text-[20px] font-bold text-white font-display">

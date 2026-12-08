@@ -267,9 +267,6 @@ export default function IndustriesPage() {
                     <h3 className="font-display text-[22px] lg:text-[26px] font-bold text-navy-950">
                       {currentSector.label}
                     </h3>
-                    <span className="px-3.5 py-1 text-[11.5px] font-mono font-medium rounded-full bg-zenith-50 text-zenith border border-zenith-200">
-                      {currentSector.badge}
-                    </span>
                   </div>
 
                   <p className="text-[16px] lg:text-[17px] font-medium text-navy-900 leading-relaxed mb-8">

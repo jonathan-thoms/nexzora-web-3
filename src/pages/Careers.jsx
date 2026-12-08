@@ -372,15 +372,18 @@ export default function Careers() {
                     <div className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
                       <div className="flex-1 min-w-0">
                         <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                          <span className="text-[11.5px] font-semibold text-zenith bg-zenith/10 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                          <span className="text-[11.5px] font-semibold text-zenith uppercase tracking-wider">
                             {job.department}
                           </span>
                           {job.experience && (
-                            <span className="text-[12px] font-medium text-navy-800 bg-navy-50 px-2.5 py-0.5 rounded-full border border-navy-100">
-                              {job.experience}
-                            </span>
+                            <>
+                              <span className="text-navy-300">·</span>
+                              <span className="text-[12px] font-medium text-navy-700">
+                                {job.experience}
+                              </span>
+                            </>
                           )}
-                          <span className="text-[12px] text-text-tertiary/70 ml-auto sm:ml-0">
+                          <span className="text-[12px] text-text-tertiary/70 ml-auto sm:ml-2">
                             {job.posted}
                           </span>
                         </div>

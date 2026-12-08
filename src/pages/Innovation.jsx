@@ -266,9 +266,10 @@ export default function Innovation() {
                 className="group block p-6 rounded-lg border border-navy-100 bg-white hover:border-zenith/30 hover:shadow-[0_8px_32px_rgba(4,30,66,0.06)] transition-all duration-300"
               >
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-zenith bg-zenith/10 px-2.5 py-1 rounded-full">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-zenith">
                     {item.type}
                   </span>
+                  <span className="text-navy-300">·</span>
                   <span className="text-[12px] text-text-tertiary">{item.date}</span>
                 </div>
                 <h3 className="text-[15px] font-semibold text-navy-950 mb-2 group-hover:text-zenith transition-colors duration-200 leading-snug">

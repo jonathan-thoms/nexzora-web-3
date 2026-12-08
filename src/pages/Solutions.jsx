@@ -191,9 +191,6 @@ export default function Solutions() {
                     <span className="font-display text-[15px] font-bold text-zenith">
                       0{i + 1}
                     </span>
-                    <span className="text-[11px] font-mono font-medium px-2.5 py-1 rounded-full bg-navy-50 text-navy-700 border border-navy-100">
-                      {solution.badge}
-                    </span>
                   </div>
 
                   <h3 className="font-display text-[20px] sm:text-[22px] font-bold text-navy-950 mb-2.5 group-hover:text-zenith transition-colors">

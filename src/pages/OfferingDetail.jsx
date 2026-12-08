@@ -120,17 +120,6 @@ export default function OfferingDetail({ type = 'service' }) {
           </nav>
 
           <div className="max-w-[780px]">
-            <motion.span
-              variants={fadeUp}
-              initial="hidden"
-              animate="visible"
-              custom={0.02}
-              className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11.5px] font-mono font-semibold bg-zenith/15 text-zenith-300 border border-zenith/30 mb-4"
-            >
-              <span className="w-1.5 h-1.5 rounded-full bg-zenith" />
-              {item.badge}
-            </motion.span>
-
             <motion.h1
               variants={fadeUp}
               initial="hidden"
